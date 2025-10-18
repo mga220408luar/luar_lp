@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LUAR｜再生美容整体 – 星森に包まれた夜、体も心も呼吸を取り戻す。</title>
+  <meta name="description" content="理学療法士監修の再生美容整体サロン LUAR。癒しと変化を両立し、体・心・美を本来の状態へ。『星森』空間（夜の森の静けさ）を世界観に、通常施術・3ヶ月パック・セルフ・メンバーをご案内。" />
+  <meta name="color-scheme" content="dark light" />
+  <!-- OGP -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="LUAR｜再生美容整体" />
+  <meta property="og:description" content="星降る森で、体も心も再生する。" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?q=80&w=1200&auto=format&fit=crop" />
+  <meta property="og:site_name" content="LUAR" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&family=Noto+Serif+JP:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind (CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            night: '#0C111B',
+            forest: '#121A14',
+            forest2: '#182621',
+            gold: '#C9A86A',
+            mist: '#EAECE9'
+          },
+          fontFamily: {
+            sans: ['Noto Sans JP', 'system-ui', 'sans-serif'],
+            serif: ['Noto Serif JP', 'serif']
+          },
+          boxShadow: { soft: '0 10px 30px rgba(0,0,0,0.25)' },
+          borderRadius: { '2xl': '1.25rem' }
+        }
+      }
+    }
+  </script>
+  <style>
+    :root{--bg-grad: radial-gradient(1200px 600px at 80% -10%, rgba(201,168,106,.15), transparent 60%), radial-gradient(900px 500px at -10% 20%, rgba(34,74,53,.18), transparent 50%), linear-gradient(180deg, #0b0f14 0%, #06090c 100%);} 
+    .forest-sky{background:var(--bg-grad);} 
+    .glass{backdrop-filter:saturate(140%) blur(8px);} 
+    .star{position:absolute;border-radius:50%;opacity:.6;filter:blur(.4px);} 
+    html{scroll-behavior:smooth}
+    body{background:#0C111B;color:#EAECE9}
+  </style>
+</head>
+<body class="font-sans antialiased">
+  <!-- Floating CTA -->
+  <a href="https://line.me/R/ti/p/@luar0408" id="float-cta" class="fixed z-40 bottom-5 right-5 shadow-soft bg-gold text-forest font-bold px-5 py-3 rounded-full focus:outline-none focus:ring-4 focus:ring-gold/40" aria-label="LINEで予約する">LINEで予約</a>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-30 bg-night/70 glass border-b border-white/5">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-full bg-gold"></div>
+        <span class="font-serif text-lg tracking-wide">LUAR</span>
+      </div>
+      <nav class="hidden md:flex gap-6 text-sm text-white/80">
+        <a href="#journey" class="hover:text-white">はじめての方へ</a>
+        <a href="#services" class="hover:text-white">メニュー</a>
+        <a href="#pack" class="hover:text-white">3ヶ月パック</a>
+        <a href="#self" class="hover:text-white">セルフ</a>
+        <a href="#membership" class="hover:text-white">メンバー</a>
+        <a href="#faq" class="hover:text-white">FAQ</a>
+        <a href="#access" class="hover:text-white">アクセス</a>
+      </nav>
+      <a href="https://line.me/R/ti/p/@luar0408" class="hidden md:inline-flex bg-gold text-forest px-4 py-2 rounded-full font-semibold">LINE予約</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="relative forest-sky overflow-hidden">
+    <div aria-hidden="true" id="stars"></div>
+    <div class="max-w-6xl mx-auto px-4 py-20 md:py-28 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h1 class="text-3xl md:text-5xl font-serif leading-[1.3] mb-5">星森に包まれた夜、<br class="hidden md:block"/>体も心も呼吸を取り戻す。</h1>
+        <p class="text-white/80 mb-6">理学療法士監修 — 再生美容整体サロン LUAR</p>
+        <ul class="text-white/80 space-y-2 mb-8">
+          <li>・一度で実感、続けて再生</li>
+          <li>・科学 × 癒し × 再生美学</li>
+          <li>・星降る森で、体・心・美が整う</li>
+        </ul>
+        <div class="flex flex-wrap gap-3">
+          <a href="https://line.me/R/ti/p/@luar0408" id="cta_line" class="bg-gold text-forest px-5 py-3 rounded-full font-bold">LINEで予約する</a>
+          <a href="#services" id="cta_trial" class="border border-white/30 px-5 py-3 rounded-full">初回体験を予約（60分）</a>
+        </div>
+      </div>
+      <div class="relative h-72 md:h-[460px] rounded-2xl overflow-hidden shadow-lg bg-night">
+        <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?q=80&w=1600&auto=format&fit=crop"
+             alt="天の川の見える星森の夜と湖面反射"
+             class="w-full h-full object-cover"
+             style="filter:brightness(0.55) contrast(1.25) saturate(1.05);"
+             loading="eager" />
+        <div class="absolute inset-0 bg-gradient-to-t from-night/80 to-transparent"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Journey -->
+  <section id="journey" class="py-16 bg-forest2/40 reveal">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-2xl md:text-3xl font-serif mb-4">はじめての方へ：変える → 磨く → 保つ</h2>
+      <p class="text-white/80 mb-8">LUARは「体を変える（施術）→見た目を磨く（美容整体）→日常で保つ（セルフ）」の順で再生を設計。3ヶ月パックとメンバーシップで継続をサポートします。</p>
+      <div class="grid md:grid-cols-3 gap-6">
+        <a href="#services" class="block p-6 rounded-2xl bg-white/5 hover:bg-white/10 transition">
+          <h3 class="font-semibold mb-2">STEP1 変える（Reborn Core）</h3>
+          <p class="text-white/80">再生美容整体で土台を再生。まずは通常施術へ。</p>
+        </a>
+        <a href="#services" class="block p-6 rounded-2xl bg-white/5 hover:bg-white/10 transition">
+          <h3 class="font-semibold mb-2">STEP2 磨く（Reborn Beauty）</h3>
+          <p class="text-white/80">美形フェイシャル／美姿勢で見た目を磨く。</p>
+        </a>
+        <a href="#self" class="block p-6 rounded-2xl bg-white/5 hover:bg-white/10 transition">
+          <h3 class="font-semibold mb-2">STEP3 保つ（Reborn Habit）</h3>
+          <p class="text-white/80">セルフメンテ45分で習慣化。</p>
+        </a>
+      </div>
+      <div class="mt-6 grid md:grid-cols-2 gap-6">
+        <a href="#pack" class="block p-6 rounded-2xl bg-gold/10 ring-1 ring-gold/30 hover:bg-gold/15 transition">
+          <h3 class="font-semibold text-gold mb-2">短期集中：Reborn 3ヶ月パック</h3>
+          <p class="text-white/85">週1ペースで「変化→定着→習慣」を3ヶ月で実感。</p>
+        </a>
+        <a href="#membership" class="block p-6 rounded-2xl bg-white/5 hover:bg-white/10 transition">
+          <h3 class="font-semibold mb-2">継続維持：メンバーシップ</h3>
+          <p class="text-white/80">月額で整える習慣をキープ。目的に合わせて選択。</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-16 reveal">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-2xl md:text-3xl font-serif mb-8">メニュー</h2>
+      <p class="text-white/70 mb-6">目的に合わせてお選びください（都度払い）</p>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Core：土から芽 -->
+        <article class="p-0 rounded-2xl bg-white/5 overflow-hidden shadow-soft">
+          <div class="h-40 bg-forest2 overflow-hidden">
+            <img id="coreImg"
+                 src="https://images.unsplash.com/photo-1465101162946-4377e57745c3?auto=format&fit=crop&w=1600&q=80"
+                 alt="土から芽が出る"
+                 class="w-full h-full object-cover opacity-80"
+                 loading="eager"
+                 onerror="if(!this.dataset.fbk){this.dataset.fbk=1;this.src='https://images.unsplash.com/photo-1524594081293-190a2fe0baae?auto=format&fit=crop&w=1600&q=80';}" />
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">Reborn Core（土台を変える）</h3>
+            <ul class="text-white/80 space-y-2">
+              <li><span class="text-white">再生美容整体（LUARメソッド）</span> ／ 60分 ／ <span class="text-gold">13,200円</span></li>
+              <li><span class="text-white">再生プレミアム</span> ／ 90分 ／ <span class="text-gold">19,800円</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Beauty：指定URL（爽やかに汗を拭う外国人女性） -->
+        <article class="p-0 rounded-2xl bg-white/5 overflow-hidden shadow-soft">
+          <div class="h-40 bg-forest2 overflow-hidden">
+            <img id="beautyImg"
+                 src="https://us.images.westend61.de/0000916297pw/portrait-of-sporty-woman-wiping-sweat-on-face-with-tank-top-at-field-CAVF40222.jpg"
+                 alt="爽やかに汗を拭う外国人女性（自然光）"
+                 class="w-full h-full object-cover opacity-80"
+                 loading="eager"
+                 onerror="if(!this.dataset.fbk){this.dataset.fbk=1;this.src='https://images.unsplash.com/photo-1599058917212-d750089bcfc3?auto=format&fit=crop&w=1600&q=80';} else if(this.dataset.fbk==1){this.dataset.fbk=2;this.src='https://images.unsplash.com/photo-1556157382-97eda2d62296?auto=format&fit=crop&w=1600&q=80';}" />
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">Reborn Beauty（見た目を磨く）</h3>
+            <ul class="text-white/80 space-y-2">
+              <li><span class="text-white">美形フェイシャル整体</span> ／ 40分 ／ <span class="text-gold">8,800円</span></li>
+              <li><span class="text-white">美姿勢ボディメイク</span> ／ 45分 ／ <span class="text-gold">9,900円</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Total -->
+        <article class="p-0 rounded-2xl bg-white/5 overflow-hidden shadow-soft md:col-span-1">
+          <div class="h-40 bg-forest2 overflow-hidden">
+            <img id="totalImg"
+                 src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=crop&w=1600&q=80"
+                 alt="自然の中で深呼吸する女性"
+                 class="w-full h-full object-cover opacity-80"
+                 loading="lazy"
+                 onerror="if(!this.dataset.fbk){this.dataset.fbk=1;this.src='https://images.unsplash.com/photo-1496307653780-42ee777d4833?auto=format&fit=crop&w=1600&q=80';}" />
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">Total Care（一度で体感）</h3>
+            <p class="text-white/80">再生＋美形 または 再生＋美姿勢のセット</p>
+            <p class="mt-2"><span class="text-white">90分</span> ／ <span class="text-gold">19,800円</span></p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-Month Pack -->
+  <section id="pack" class="py-16 bg-forest2/40 reveal">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-2xl md:text-3xl font-serif mb-8">Reborn 3ヶ月パック（集中再生プログラム）</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl bg-white/5">
+          <h3 class="font-semibold">Reborn Basic Pack</h3>
+          <p class="text-gold mt-1">69,300円</p>
+          <p class="text-white/80 mt-3">月2（計6回）＋セルフ2回相当／約12％特典</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-white/5 border border-gold/40">
+          <h3 class="font-semibold">Reborn Program Pack</h3>
+          <p class="text-gold mt-1">132,000円</p>
+          <p class="text-white/80 mt-3">週1（計12回）＋セルフ無制限／約17％特典</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-white/5">
+          <h3 class="font-semibold">Reborn Premium Pack</h3>
+          <p class="text-gold mt-1">198,000円</p>
+          <p class="text-white/80 mt-3">再生プレミアム×12＋フェイシャル2回＋セルフ無制限</p>
+        </div>
+      </div>
+      <p class="text-white/60 text-sm mt-4">※ 3ヶ月で“変化→定着→習慣”を実現。前払い特典として提示。</p>
+    </div>
+  </section>
+
+  <!-- Self Plans -->
+  <section id="self" class="py-16 reveal">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-2xl md:text-3xl font-serif mb-8">Self Reborn Studio（自己再生空間 / 45分）</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl bg-white/5">
+          <h3 class="font-semibold">Basic</h3>
+          <p class="text-gold mt-1">8,800円/月</p>
+          <p class="text-white/80 mt-3">24hセルフ利用・動画ガイド・AI姿勢測定（月4回想定）</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-white/5 border border-gold/40">
+          <h3 class="font-semibold">Pro</h3>
+          <p class="text-gold mt-1">11,000円/月</p>
+          <p class="text-white/80 mt-3">Basic＋月1理学療法士フィードバック（月6回想定）</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-white/5">
+          <h3 class="font-semibold">Premium</h3>
+          <p class="text-gold mt-1">13,200円/月</p>
+          <p class="text-white/80 mt-3">Pro＋<b>優先予約ウィンドウ（前日枠通知）</b>・限定動画（月8回想定）</p>
+        </div>
+      </div>
+      <p class="text-white/60 text-sm mt-4">※ 割引は“習慣化特典”として表現（安売り表現は避けます）</p>
+    </div>
+  </section>
+
+  <!-- Membership -->
+  <section id="membership" class="py-16 bg-forest2/40 reveal">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-2xl md:text-3xl font-serif mb-8">メンバーシップ</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl bg-white/5">
+          <h3 class="font-semibold">ベーシック</h3>
+          <p class="text-gold mt-1">18,700円/月</p>
+          <p class="text-white/80 mt-3">再生60分×2回／月</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-white/5 border border-gold/40">
+          <h3 class="font-semibold">リボーン</h3>
+          <p class="text-gold mt-1">33,000円/月</p>
+          <p class="text-white/80 mt-3">再生×4回＋美形×1回＋セルフ無制限</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-white/5">
+          <h3 class="font-semibold">プレミアム</h3>
+          <p class="text-gold mt-1">55,000円/月</p>
+          <p class="text-white/80 mt-3">再生週１回＋全メニュー優待＋<b>優先予約枠</b></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Flow / FAQ / Access -->
+  <section id="faq" class="py-16 reveal">
+    <div class="max-w-6xl mx-auto px-4 grid lg:grid-cols-3 gap-10">
+      <div class="lg:col-span-2">
+        <h2 class="text-2xl md:text-3xl font-serif mb-6">ご利用の流れ</h2>
+        <ol class="space-y-3 text-white/85">
+          <li class="p-4 rounded-2xl bg-white/5">① LINEまたはWEBで予約</li>
+          <li class="p-4 rounded-2xl bg-white/5">② 来店：カウンセリング × 姿勢AI分析</li>
+          <li class="p-4 rounded-2xl bg-white/5">③ 施術：再生メソッド体験（星森空間）</li>
+          <li class="p-4 rounded-2xl bg-white/5">④ プラン提案：3ヶ月/メンバー/セルフ</li>
+        </ol>
+        <h2 class="text-2xl md:text-3xl font-serif mt-10 mb-6">よくある質問</h2>
+        <div class="divide-y divide-white/10">
+          <details class="p-4 bg-white/5 rounded-t-2xl">
+            <summary class="font-semibold cursor-pointer">痛みはありますか？</summary>
+            <p class="mt-2 text-white/80">痛みを最小化した安全な手技です。眠くなる心地よさが特徴です。</p>
+          </details>
+          <details class="p-4 bg-white/5">
+            <summary class="font-semibold cursor-pointer">どのくらいの頻度で通えば良い？</summary>
+            <p class="mt-2 text-white/80">初月は週1、2ヶ月目は週1、3ヶ月目は月2＋セルフを推奨します。</p>
+          </details>
+          <details class="p-4 bg-white/5 rounded-b-2xl">
+            <summary class="font-semibold cursor-pointer">男性も利用できますか？</summary>
+            <p class="mt-2 text-white/80">はい、性別問わずご利用いただけます。</p>
+          </details>
+        </div>
+      </div>
+
+      <!-- Access -->
+      <div id="access" class="lg:col-span-1">
+        <h2 class="text-2xl md:text-3xl font-serif mb-6">アクセス・営業時間・予約</h2>
+        <div class="p-5 rounded-2xl bg-white/5">
+          <p class="text-white/80">営業時間：<b>24時間・不定休</b></p>
+          <div class="mt-4 h-48 rounded-xl overflow-hidden bg-white/10">
+            <iframe
+              title="Google Map - 群馬県前橋市朝日町３丁目２５−8"
+              width="100%" height="100%" style="border:0"
+              loading="lazy" allowfullscreen
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=%E7%BE%A4%E9%A6%AC%E7%9C%8C%E5%89%8D%E6%A9%8B%E5%B8%82%E6%9C%9D%E6%97%A5%E7%94%BA%EF%BC%93%E4%B8%81%E7%9B%AE%EF%BC%92%EF%BC%95%E2%88%928&output=embed">
+            </iframe>
+          </div>
+          <a href="https://line.me/R/ti/p/@luar0408" class="mt-5 inline-flex bg-gold text-forest px-5 py-3 rounded-full font-bold">LINEで予約する</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-10 border-t border-white/10 bg-forest2/60">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row gap-6 items-start md:items-center justify-between">
+      <div>
+        <div class="flex items-center gap-3 mb-2">
+          <div class="w-7 h-7 rounded-full bg-gold"></div>
+          <span class="font-serif text-lg">LUAR</span>
+        </div>
+        <p class="text-xs text-white/60" id="legal">© <span id="y"></span> LUAR. 価格は税込み表記です。内容は予告なく変更になる場合があります。</p>
+      </div>
+      <div class="text-sm text-white/70">一度で実感、続けて再生。</div>
+    </div>
+  </footer>
+
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "LUAR 再生美容整体サロン",
+    "description": "理学療法士監修。夜の森の静けさ『星森』空間で再生美容整体を提供。",
+    "image": "https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?q=80&w=1200&auto=format&fit=crop",
+    "url": "https://example.com",
+    "address": {"@type": "PostalAddress", "addressCountry": "JP"},
+    "openingHours": "Mo-Su 00:00-23:59",
+    "priceRange": "$$$",
+    "telephone": "+81-00-0000-0000"
+  }
+  </script>
+
+  <!-- JS: stars / reveal / GA / A-B headline -->
+  <script>
+    // Year
+    document.getElementById('y') && (document.getElementById('y').textContent = new Date().getFullYear());
+
+    // Decorative stars
+    const starWrap = document.getElementById('stars');
+    if (starWrap && matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+      for (let i = 0; i < 280; i++) {
+        const s = document.createElement('span');
+        const size = Math.random() * 1.6 + 0.5;
+        s.className = 'star';
+        s.style.width = size + 'px';
+        s.style.height = size + 'px';
+        s.style.left = (Math.random() * 100) + '%';
+        s.style.top = (Math.random() * 100) + '%';
+        s.style.background = 'rgba(255,255,255,' + (Math.random() * 0.9 + 0.1) + ')';
+        starWrap.appendChild(s);
+      }
+      starWrap.className = 'absolute inset-0 pointer-events-none';
+    }
+
+    // Reveal on scroll
+    if ('IntersectionObserver' in window && matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+      const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('is-in') }) }, {threshold: .08});
+      document.querySelectorAll('.reveal').forEach(el=> io.observe(el));
+    }
+
+    // A/B headline variant via ?h=variantB
+    const params = new URLSearchParams(location.search);
+    if (params.get('h') === 'variantB') {
+      const h1 = document.querySelector('#hero h1');
+      if (h1) h1.textContent = '姿勢が整えば、人生が動き出す。';
+    }
+
+    // (placeholder) GA hooks
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments)}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXX');
+    document.getElementById('cta_line')?.addEventListener('click',()=>gtag('event','click',{label:'cta_line'}));
+    document.getElementById('cta_trial')?.addEventListener('click',()=>gtag('event','click',{label:'cta_trial'}));
+    document.getElementById('float-cta')?.addEventListener('click',()=>gtag('event','click',{label:'float_cta'}));
+  </script>
+</body>
+</html>
